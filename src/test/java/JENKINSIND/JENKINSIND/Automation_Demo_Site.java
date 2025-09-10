@@ -14,7 +14,12 @@ public class Automation_Demo_Site {
     By Phone = By.xpath("//*[@id=\"basicBootstrapForm\"]/div[4]/div/input");
     By Gender = By.xpath("//*[@id=\"basicBootstrapForm\"]/div[5]/div/label[1]/input");
     By Language = By.id("msdd"); // Click to open language dropdown
-    By Cricket = By.id("checkbox1"); // Fixed locator for hobby - Cricket
+    By Cricket = By.id("checkbox1");
+    By Password=By.id("firstpassword");
+    By Password2=By.id("secondpassword");
+    
+    
+  // Fixed locator for hobby - Cricket
     By Submit = By.id("submitbtn"); // Submit button (update if different)
 
     // Constructor
@@ -23,7 +28,7 @@ public class Automation_Demo_Site {
     }
 
     // Method to fill the form
-    public void fillForm(String firstName, String lastName, String address, String email, String phone) {
+    public void fillForm(String firstName, String lastName, String address, String email, String phone,String firstpassword,String secondpassword) {
         driver.findElement(Full_Name).sendKeys(firstName);
         driver.findElement(Last_Name).sendKeys(lastName);
         driver.findElement(Address).sendKeys(address);
@@ -31,6 +36,9 @@ public class Automation_Demo_Site {
         driver.findElement(Phone).sendKeys(phone);
         driver.findElement(Gender).click();
         driver.findElement(Cricket).click();
+        driver.findElement(Password).sendKeys(firstpassword);
+        driver.findElement(Password2).sendKeys(secondpassword);
+        
         // Skipping language selection (needs separate handling as it's a custom dropdown)
     }
 

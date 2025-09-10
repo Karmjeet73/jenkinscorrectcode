@@ -15,7 +15,7 @@ public class TestRunner extends BaseTest {
           logger.error("Simulated error for logging");
         Automation_Demo_Site ads = new Automation_Demo_Site(driver);
         logger.debug("Filling in test data...");
-        ads.fillForm("karmjeet", "Mor", "gurugram", "test@gmail.com", "9729951696");
+        ads.fillForm("karmjeet", "Mor", "gurugram", "test@gmail.com", "9729951696","123456789","123456789");
         ads.submitForm(); // Don't forget this
     }
 }
